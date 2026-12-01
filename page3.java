@@ -1,4 +1,0 @@
-//dasdwasd
-public class Wow{
-
-}
