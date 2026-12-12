@@ -1,3 +1,3 @@
 //dsadwasdas
-public class Vaib{
+public class People{
 }
