@@ -1,1 +1,3 @@
 //dsadwasdas
+public class People{
+}
